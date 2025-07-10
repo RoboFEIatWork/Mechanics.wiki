@@ -10,4 +10,3 @@ Welcome to the mechanical section of the project wiki. Here you will find docume
 - [Wheels and Mobility](./Mobility)
 - [Materials and Manufacturing](./Materials)
 - [Assembly Instructions](./Assembly)
-- [CAD Files and Diagrams](./CAD-Files)
