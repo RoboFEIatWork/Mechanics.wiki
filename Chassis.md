@@ -1,5 +1,3 @@
-# Chassis
-
 The chassis serves as the main structural backbone of the robot, providing support, protection, and mounting points for all subsystems — including the manipulator, electronics, batteries, and sensors.
 
 While the robot's locomotion is handled by the KUKA base, the chassis was **entirely custom-designed and manufactured** to meet our performance and integration goals. Its design emphasizes **modularity, ease of maintenance, and structural rigidity**, while keeping the weight as low as possible.
