@@ -19,8 +19,8 @@ Our manipulator was designed from scratch to meet specific requirements in terms
 
 | Feature              | Specification                |
 |----------------------|------------------------------|
-| Max reach            | 450mm                        |
-| Payload capacity     | [e.g., 500 g]                |
+| Max reach            | 450mm (expandable by editing the link piece)|
+| Payload capacity     | WIP                          |
 | Number of joints     | 5 + 1 (gripper)              |
 | Material composition | PLA + Carbon Fiber + ABS     |
 
