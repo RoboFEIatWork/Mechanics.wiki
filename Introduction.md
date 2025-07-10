@@ -10,9 +10,8 @@ From the manipulator to the sensor mounts, every element has been engineered to 
 
 - An overview of the mechanical architecture and layout  
 - Details of the custom-designed structures: chassis, arm, mounts, and brackets  
-- CAD files, diagrams, and technical drawings  
+- STL, DXF and STEP files.
 - Assembly guides and material specifications  
-- Design rationale and engineering trade-offs
 
 ---
 
