@@ -1,6 +1,6 @@
-Welcome to the **mechanical documentation** of the RoboFEI@AtWork robot.
+Welcome to the mechanical documentation of the **RoboFEI@AtWork** robot.
 
-This Wiki provides a clear and detailed overview of the mechanical structure of our robot, including design principles, structural components, and decisions made throughout the development process. Our robot is built upon a **KUKA omnidirectional base with four mecanum wheels**, allowing for holonomic movement in any direction. While the base provides mobility, **all other mechanical components were custom-designed and fabricated in-house** by our team.
+This Wiki provides a clear and detailed overview of the mechanical structure of our robot, including design principles, structural components, and decisions made throughout the development process. Our robot is built upon a **KUKA omnidirectional base with four mecanum wheels**, allowing for movement in any direction. While the base provides mobility, **all other mechanical components were custom-designed and fabricated in-house** by our team.
 
 From the manipulator to the sensor mounts, every element has been engineered to be modular, lightweight, and compatible with the challenges presented by the RoboCup@Work environment.
 
